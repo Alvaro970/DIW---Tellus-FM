@@ -12162,10 +12162,10 @@ body.login footer {
     text-align: left;
   }
 }
-/* ===========================================================
-   EMISORAS · World Wide FM  (todo dentro de body.emisoras)
+/* 
+   EMISORAS (todo dentro de body.emisoras)
    Móvil por defecto; a partir de $desktop se ve la versión ordenador
-   =========================================================== */
+*/
 /* ---------- MÓVIL (por defecto) ---------- */
 body.emisoras {
   padding: 0;
@@ -12181,7 +12181,8 @@ body.emisoras main.pantalla {
   display: flex;
   flex-direction: column;
   max-width: 480px;
-  min-height: 100vh;
+  height: 100vh;
+  height: 100dvh;
   margin: 0 auto;
   overflow: hidden;
   background: white;
@@ -12194,17 +12195,22 @@ body.emisoras {
 }
 body.emisoras .lateral {
   position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
+  flex: 1;
+  min-height: 0;
   padding: 24px 14px 15px;
 }
 body.emisoras .mapa {
   position: absolute;
   left: 50%;
-  top: 147px;
+  top: 50%;
   width: 114%;
   max-width: none;
-  transform: translateX(-50%);
+  transform: translate(-50%, -50%);
+  opacity: 0.1;
+  pointer-events: none;
 }
 body.emisoras .buscador, body.emisoras .filtros, body.emisoras .lista {
   position: relative;
@@ -12292,6 +12298,9 @@ body.emisoras .lista {
   flex-direction: column;
   gap: 24px;
   margin: 10px 6px 0;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
 }
 body.emisoras .emisora {
   display: flex;
@@ -12502,14 +12511,6 @@ body.emisoras .control--play::after {
     padding: 16px 23px 26px 30px;
     background: linear-gradient(180deg, rgba(114, 153, 162, 0.65), rgba(42, 57, 60, 0.65));
     border-radius: 44px;
-  }
-  body.emisoras .mapa {
-    left: 4px;
-    top: 156px;
-    width: 420px;
-    height: 420px;
-    object-fit: cover;
-    transform: none;
   }
   body.emisoras .buscador::before {
     display: none;
