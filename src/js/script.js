@@ -31,6 +31,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+//Logica del boton
+const btnLogin = document.getElementById('btnLogin');
+
+if (btnLogin) {
+  btnLogin.addEventListener('click', () => {
+    window.location.href = 'html/emisoras.html';
+  });
+}
+
 
 
 // === 3.Formulario Login ===
