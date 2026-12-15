@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Wide FM - Emisoras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/miestilo.css">
+  
+</head>
+<body class="emisoras">
+  <main class="pantalla">
+
+    <!-- Solo escritorio: fondo y panel de perfil -->
+    <img class="fondo" src="https://placehold.co/1920x1122" alt="">
+    <div class="perfil"><a href="#" aria-label="Perfil"></a></div>
+
+    <!-- Buscador, filtros y lista (con el mapa detrás) -->
+    <section class="lateral">
+      <img class="mapa" src="https://placehold.co/459x447" alt="Mapa de emisoras">
+
+      <div class="buscador">
+        <input type="search" placeholder="Buscar emisora" aria-label="Buscar emisora">
+      </div>
+
+      <div class="filtros">
+        <button class="chip chip--on" type="button" aria-label="Filtros"></button>
+        <button class="chip chip--off" type="button">España</button>
+      </div>
+
+      <ul class="lista">
+        <li class="emisora"><img src="https://placehold.co/46x42" alt="">Europa FM.</li>
+        <li class="emisora"><img src="https://placehold.co/49x36" alt="">esRadio.</li>
+        <li class="emisora"><img src="https://placehold.co/44x44" alt="">Los 40 dance.</li>
+        <li class="emisora"><img src="https://placehold.co/47x34" alt="">Rne.</li>
+        <li class="emisora"><img src="https://placehold.co/41x38" alt="">America 103.</li>
+        <li class="emisora"><img src="https://placehold.co/48x41" alt="">Radio Marca.</li>
+        <li class="emisora"><img src="https://placehold.co/41x41" alt="">RAC1.</li>
+      </ul>
+    </section>
+
+    <!-- Reproductor -->
+    <section class="reproductor" aria-label="Reproductor">
+      <div class="reproductor__titulo">
+        <button class="control control--extra" type="button" aria-label="Opciones"></button>
+        <p>Los 40 Principales<br>País: España</p>
+        <button class="control control--fav" type="button" aria-label="Favorito"></button>
+      </div>
+
+      <div class="reproductor__controles">
+        <button class="control control--izq" type="button" aria-label="Anterior"></button>
+        <button class="control control--play" type="button" aria-label="Reproducir"></button>
+        <button class="control control--der" type="button" aria-label="Siguiente"></button>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

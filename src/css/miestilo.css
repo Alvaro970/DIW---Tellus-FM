@@ -12162,6 +12162,407 @@ body.login footer {
     text-align: left;
   }
 }
+/* ===========================================================
+   EMISORAS · World Wide FM  (todo dentro de body.emisoras)
+   Móvil por defecto; a partir de $desktop se ve la versión ordenador
+   =========================================================== */
+/* ---------- MÓVIL (por defecto) ---------- */
+body.emisoras {
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+body.emisoras p, body.emisoras ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+body.emisoras main.pantalla {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  background: white;
+}
+body.emisoras .fondo, body.emisoras .perfil {
+  display: none;
+}
+body.emisoras {
+  /* Buscador, filtros y lista (el mapa va detrás) */
+}
+body.emisoras .lateral {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 14px 15px;
+}
+body.emisoras .mapa {
+  position: absolute;
+  left: 50%;
+  top: 147px;
+  width: 114%;
+  max-width: none;
+  transform: translateX(-50%);
+}
+body.emisoras .buscador, body.emisoras .filtros, body.emisoras .lista {
+  position: relative;
+}
+body.emisoras .buscador {
+  height: 56px;
+  background: #F5F5F5;
+  border-radius: 16px;
+  outline: 1px solid #AFBBD2;
+  outline-offset: -1px;
+}
+body.emisoras .buscador input {
+  width: 100%;
+  height: 100%;
+  padding: 0 52px;
+  font: 400 16px/1 "Inter", sans-serif;
+  background: none;
+  border: 0;
+  border-radius: 16px;
+}
+body.emisoras .buscador::before {
+  content: "";
+  position: absolute;
+  left: 16.67px;
+  top: 17.5px;
+  width: 18.67px;
+  height: 21px;
+  outline: 1.6px solid #1E1E1E;
+  outline-offset: -0.8px;
+}
+body.emisoras .buscador::after {
+  content: "";
+  position: absolute;
+  left: auto;
+  top: 19px;
+  width: 18px;
+  height: 18px;
+  right: 20.84px;
+  background: #929AA9;
+}
+body.emisoras .buscador::before, body.emisoras .buscador::after {
+  pointer-events: none;
+}
+body.emisoras .filtros {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+body.emisoras .chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px;
+  border: 0;
+  border-radius: 8px;
+  font: 400 16px/16px "Inter", sans-serif;
+  cursor: pointer;
+}
+body.emisoras .chip::before {
+  content: "";
+}
+body.emisoras .chip--on {
+  background: #2C2C2C;
+}
+body.emisoras .chip--on::before {
+  width: 15px;
+  height: 16.66px;
+  outline: 1px solid #fff;
+  outline-offset: -0.5px;
+}
+body.emisoras .chip--off {
+  justify-content: space-between;
+  width: 106px;
+  color: #757575;
+  background: #F5F5F5;
+}
+body.emisoras .chip--off::before {
+  width: 10px;
+  height: 10px;
+  margin-left: 6px;
+  outline: 2px solid #757575;
+  outline-offset: -1px;
+}
+body.emisoras .lista {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 10px 6px 0;
+}
+body.emisoras .emisora {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 17px;
+  height: 60px;
+  padding-left: 18px;
+  font: 400 15px "Fragment Mono", monospace;
+  color: #000;
+  background: rgba(217, 217, 217, 0.8);
+  border-radius: 23px;
+}
+body.emisoras .emisora img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+body.emisoras {
+  /* Reproductor */
+}
+body.emisoras .reproductor {
+  position: relative;
+  margin-top: auto;
+  min-height: 248px;
+  padding: 45px 32px 0 31px;
+  color: #000;
+  background: linear-gradient(180deg, #87B6C1 24%, #40565B 100%);
+  border-radius: 34px 34px 0 0;
+}
+body.emisoras .reproductor::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  width: 166px;
+  height: 6px;
+  background: #000;
+  opacity: 0.15;
+  border-radius: 3px;
+  transform: translateX(-50%);
+}
+body.emisoras .reproductor__titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body.emisoras .reproductor p {
+  flex: 1;
+  font: 400 15px/1.3 "Fragment Mono", monospace;
+  text-align: center;
+}
+body.emisoras .reproductor__controles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  margin-top: 30px;
+}
+body.emisoras {
+  /* Botones del reproductor (iconos provisionales de Figma) */
+}
+body.emisoras .control {
+  position: relative;
+  flex-shrink: 0;
+  padding: 0;
+  overflow: hidden;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+body.emisoras .control:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+body.emisoras .control--extra, body.emisoras .control--fav {
+  width: 34px;
+  height: 34px;
+}
+body.emisoras .control--izq, body.emisoras .control--der {
+  width: 48px;
+  height: 48px;
+}
+body.emisoras .control--izq::before, body.emisoras .control--der::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  width: 28px;
+  height: 32px;
+  outline: 4px solid #fff;
+  outline-offset: -2px;
+}
+body.emisoras .control--der {
+  transform: rotate(180deg);
+}
+body.emisoras .control--extra::before {
+  content: "";
+  position: absolute;
+  left: 4.25px;
+  top: 2.83px;
+  width: 25.5px;
+  height: 28.33px;
+  background: #fff;
+}
+body.emisoras .control--fav::before {
+  content: "";
+  position: absolute;
+  left: 2.19px;
+  top: 4.25px;
+  width: 29.61px;
+  height: 25.83px;
+  outline: 4px solid #fff;
+  outline-offset: -2px;
+}
+body.emisoras .control--play {
+  width: 84px;
+  height: 84px;
+}
+body.emisoras .control--play::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  width: 70px;
+  height: 70px;
+  outline: 4px solid rgba(249, 222, 220, 0.08);
+  outline-offset: -2px;
+  background: #fff;
+}
+body.emisoras .control--play::after {
+  content: "";
+  position: absolute;
+  left: 33.67px;
+  top: 27.04px;
+  width: 22.92px;
+  height: 30.92px;
+  background: #1D1B20;
+}
+
+/* ---------- ESCRITORIO: paneles de cristal a la derecha ---------- */
+@media (min-width: 62rem) {
+  body.emisoras main.pantalla {
+    display: block;
+    max-width: none;
+    margin: 0;
+  }
+  body.emisoras .fondo {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  body.emisoras {
+    /* Panel pequeño de arriba a la izquierda */
+  }
+  body.emisoras .perfil {
+    display: block;
+    position: absolute;
+    left: 15px;
+    top: 16px;
+    width: 112px;
+    height: 96px;
+    background: linear-gradient(180deg, rgba(114, 153, 162, 0.65), rgba(42, 57, 60, 0.65));
+    border-radius: 44px;
+  }
+  body.emisoras .perfil::after {
+    content: "";
+    position: absolute;
+    left: 99px;
+    top: 29px;
+    width: 5px;
+    height: 43.52px;
+    background: #8E8E93;
+    border-radius: 3px;
+  }
+  body.emisoras .perfil a {
+    position: absolute;
+    left: 14px;
+    top: 17px;
+    width: 63px;
+    height: 62px;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 100px;
+  }
+  body.emisoras .perfil a::after {
+    content: "";
+    position: absolute;
+    left: 9.31px;
+    top: 15.5px;
+    width: 44.39px;
+    height: 39.73px;
+    background: #0E4957;
+  }
+  body.emisoras {
+    /* Panel derecho: buscador + filtro + lista */
+  }
+  body.emisoras .lateral {
+    position: absolute;
+    right: 20px;
+    top: 16px;
+    bottom: 315px;
+    width: 427px;
+    padding: 16px 23px 26px 30px;
+    background: linear-gradient(180deg, rgba(114, 153, 162, 0.65), rgba(42, 57, 60, 0.65));
+    border-radius: 44px;
+  }
+  body.emisoras .mapa {
+    left: 4px;
+    top: 156px;
+    width: 420px;
+    height: 420px;
+    object-fit: cover;
+    transform: none;
+  }
+  body.emisoras .buscador::before {
+    display: none;
+  }
+  body.emisoras .buscador input {
+    padding: 0 52px 0 16px;
+  }
+  body.emisoras .filtros {
+    margin-top: 14px;
+  }
+  body.emisoras .chip--on {
+    display: none;
+  }
+  body.emisoras .lista {
+    flex: 1;
+    min-height: 0;
+    gap: 27px;
+    margin: 15px 15.5px 0 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(142, 142, 147, 0.5) transparent;
+  }
+  body.emisoras .emisora {
+    gap: 8px;
+    padding-left: 14px;
+    background: rgba(217, 217, 217, 0.4);
+  }
+  body.emisoras {
+    /* Panel derecho de abajo: reproductor */
+  }
+  body.emisoras .reproductor {
+    position: absolute;
+    right: 20px;
+    bottom: 26px;
+    width: 427px;
+    height: 258px;
+    min-height: 0;
+    margin: 0;
+    padding: 52px 48px 0 56px;
+    color: #fff;
+    background: linear-gradient(180deg, rgba(114, 153, 162, 0.65), rgba(42, 57, 60, 0.65));
+    border-radius: 44px;
+  }
+  body.emisoras .reproductor::before {
+    content: none;
+  }
+  body.emisoras .reproductor p {
+    font-size: 16px;
+  }
+  body.emisoras .reproductor__controles {
+    margin-top: 38px;
+  }
+}
 /* BOTÓN MODO OSCURO · esquina inferior derecha */
 #theme-toggle {
   position: fixed;
