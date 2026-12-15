@@ -6,9 +6,9 @@ Cloude: Logo Tellus FM
 
 pexels--------
 -Autores:
-    -nisantaneja
-    -syd-trgt
-    -zelch
+    - [nishantaneja](https://www.pexels.com/es-es/@nishantaneja/)
+    - [syd.trgt](https://www.pexels.com/es-es/@syd-trgt-335495720/)
+    - [Zelch Csaba](https://www.pexels.com/@zelch/)
 
 -----------------VIDEO-------------------
 pixabay: Nasa-Imagery
