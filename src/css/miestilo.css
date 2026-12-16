@@ -12664,4 +12664,43 @@ body.emisoras .control--play::after {
 }
 [data-bs-theme=dark] body.login footer {
   color: #9CA3AF;
+}
+
+/* ---------- VÍDEO Y AUDIO DE INICIO (solo escritorio) ---------- */
+@media (min-width: 62rem) {
+  body.login aside {
+    position: relative;
+    isolation: isolate;
+    padding-bottom: 130px;
+    background: #000;
+  }
+  body.login aside video {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  body.login aside::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(60, 60, 67, 0.35);
+    pointer-events: none;
+  }
+  body.login aside {
+    pointer-events: none;
+  }
+  body.login aside video, body.login aside audio {
+    pointer-events: auto;
+  }
+  body.login aside audio {
+    width: 100%;
+    max-width: 360px;
+  }
+  body.login footer {
+    bottom: 80px;
+  }
 }/*# sourceMappingURL=miestilo.css.map */

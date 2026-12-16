@@ -12,10 +12,19 @@
 <body class="login">
     <!-- Panel izquierdo: solo se ve en escritorio (@media en el css) -->
     <aside>
-        <img src="./media/img/" alt="">
+        <video id="videoIntro" controls muted loop playsinline preload="none" poster="./media/img/poster_earth.jpg" aria-label="La Tierra girando">
+            <source src="./media/video/earth_spinning.webm" type="video/webm">
+            <source src="./media/video/earth_spinning.mp4" type="video/mp4">
+        </video>
         <strong>Tellus FM</strong>
         <h2>Sintoniza la frecuencia global</h2>
         <p>La radio que redefine el sonido urbano, directamente en tu escritorio. Conéctate con miles de oyentes en todo el mundo.</p>
+
+        <audio id="audioIntro" controls preload="none" aria-label="Intro de Tellus FM">
+            <source src="./media/audio/intro_Trello_FM.ogg" type="audio/ogg">
+            <source src="./media/audio/intro_Trello_FM.mp3" type="audio/mpeg">
+            Tu navegador no puede reproducir este audio.
+        </audio>
     </aside>
 
     <header>

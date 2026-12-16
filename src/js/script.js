@@ -58,4 +58,23 @@ if (btnLogin) {
     });
   }
 
+  // === Intro de inicio de sesión (solo escritorio) ===
+const videoIntro = document.getElementById('videoIntro');
+const audioIntro = document.getElementById('audioIntro');
+
+if (videoIntro && audioIntro && window.matchMedia('(min-width: 62rem)').matches) {
+  videoIntro.play().catch(() => {});
+
+  // El navegador suele bloquear el sonido hasta que el usuario hace algo
+  audioIntro.play().catch(() => {
+    const sonar = (evento) => {
+      document.removeEventListener('click', sonar);
+      document.removeEventListener('keydown', sonar);
+      if (evento.target !== audioIntro) audioIntro.play().catch(() => {});
+    };
+    document.addEventListener('click', sonar);
+    document.addEventListener('keydown', sonar);
+  });
+}
+
   
