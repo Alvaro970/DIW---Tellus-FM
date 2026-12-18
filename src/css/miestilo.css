@@ -11866,7 +11866,9 @@ body {
   box-sizing: border-box;
 }
 
-header, main, footer {
+header,
+main,
+footer {
   max-width: 480px;
   margin: 0 auto;
 }
@@ -11948,13 +11950,19 @@ body.login {
 body.login aside {
   display: none;
 }
-body.login header, body.login main, body.login footer {
+body.login header,
+body.login main,
+body.login footer {
   width: 100%;
 }
-body.login h1, body.login .h1, body.login h2, body.login .h2, body.login p {
+body.login h1, body.login .h1,
+body.login h2,
+body.login .h2,
+body.login p {
   margin: 0;
 }
-body.login input, body.login button {
+body.login input,
+body.login button {
   border-radius: 16px;
 }
 body.login a {
@@ -12140,7 +12148,8 @@ body.login footer {
   body.login aside p {
     color: #D1D5DB;
   }
-  body.login header, body.login main {
+  body.login header,
+  body.login main {
     grid-column: 2;
     width: 90%;
   }
@@ -12171,7 +12180,8 @@ body.emisoras {
   padding: 0;
   font-family: "Inter", sans-serif;
 }
-body.emisoras p, body.emisoras ul {
+body.emisoras p,
+body.emisoras ul {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -12187,7 +12197,8 @@ body.emisoras main.pantalla {
   overflow: hidden;
   background: white;
 }
-body.emisoras .fondo, body.emisoras .perfil {
+body.emisoras .fondo,
+body.emisoras .perfil {
   display: none;
 }
 body.emisoras {
@@ -12212,7 +12223,9 @@ body.emisoras .mapa {
   opacity: 0.1;
   pointer-events: none;
 }
-body.emisoras .buscador, body.emisoras .filtros, body.emisoras .lista {
+body.emisoras .buscador,
+body.emisoras .filtros,
+body.emisoras .lista {
   position: relative;
 }
 body.emisoras .buscador {
@@ -12231,28 +12244,23 @@ body.emisoras .buscador input {
   border: 0;
   border-radius: 16px;
 }
-body.emisoras .buscador::before {
-  content: "";
+body.emisoras .buscador .bi-search,
+body.emisoras .buscador .bi-person {
   position: absolute;
-  left: 16.67px;
-  top: 17.5px;
-  width: 18.67px;
-  height: 21px;
-  outline: 1.6px solid #1E1E1E;
-  outline-offset: -0.8px;
-}
-body.emisoras .buscador::after {
-  content: "";
-  position: absolute;
-  left: auto;
-  top: 19px;
-  width: 18px;
-  height: 18px;
-  right: 20.84px;
-  background: #929AA9;
-}
-body.emisoras .buscador::before, body.emisoras .buscador::after {
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
   pointer-events: none;
+}
+body.emisoras .buscador .bi-search {
+  right: 20px;
+  font-size: 18px;
+  color: #929AA9;
+}
+body.emisoras .buscador .bi-person {
+  left: 17px;
+  font-size: 20px;
+  color: #1E1E1E;
 }
 body.emisoras .filtros {
   display: flex;
@@ -12268,17 +12276,11 @@ body.emisoras .chip {
   font: 400 16px/16px "Inter", sans-serif;
   cursor: pointer;
 }
-body.emisoras .chip::before {
-  content: "";
-}
 body.emisoras .chip--on {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
   background: #2C2C2C;
-}
-body.emisoras .chip--on::before {
-  width: 15px;
-  height: 16.66px;
-  outline: 1px solid #fff;
-  outline-offset: -0.5px;
 }
 body.emisoras .chip--off {
   justify-content: space-between;
@@ -12286,12 +12288,9 @@ body.emisoras .chip--off {
   color: #757575;
   background: #F5F5F5;
 }
-body.emisoras .chip--off::before {
-  width: 10px;
-  height: 10px;
+body.emisoras .chip--off .bi {
   margin-left: 6px;
-  outline: 2px solid #757575;
-  outline-offset: -1px;
+  font-size: 12px;
 }
 body.emisoras .lista {
   display: flex;
@@ -12362,13 +12361,15 @@ body.emisoras .reproductor__controles {
   margin-top: 30px;
 }
 body.emisoras {
-  /* Botones del reproductor (iconos provisionales de Figma) */
+  /* Botones del reproductor (Bootstrap Icons) */
 }
 body.emisoras .control {
-  position: relative;
+  display: grid;
+  place-items: center;
   flex-shrink: 0;
   padding: 0;
-  overflow: hidden;
+  line-height: 1;
+  color: #fff;
   background: none;
   border: 0;
   cursor: pointer;
@@ -12380,66 +12381,17 @@ body.emisoras .control:focus-visible {
 body.emisoras .control--extra, body.emisoras .control--fav {
   width: 34px;
   height: 34px;
+  font-size: 28px;
 }
 body.emisoras .control--izq, body.emisoras .control--der {
   width: 48px;
   height: 48px;
-}
-body.emisoras .control--izq::before, body.emisoras .control--der::before {
-  content: "";
-  position: absolute;
-  left: 10px;
-  top: 8px;
-  width: 28px;
-  height: 32px;
-  outline: 4px solid #fff;
-  outline-offset: -2px;
-}
-body.emisoras .control--der {
-  transform: rotate(180deg);
-}
-body.emisoras .control--extra::before {
-  content: "";
-  position: absolute;
-  left: 4.25px;
-  top: 2.83px;
-  width: 25.5px;
-  height: 28.33px;
-  background: #fff;
-}
-body.emisoras .control--fav::before {
-  content: "";
-  position: absolute;
-  left: 2.19px;
-  top: 4.25px;
-  width: 29.61px;
-  height: 25.83px;
-  outline: 4px solid #fff;
-  outline-offset: -2px;
+  font-size: 40px;
 }
 body.emisoras .control--play {
   width: 84px;
   height: 84px;
-}
-body.emisoras .control--play::before {
-  content: "";
-  position: absolute;
-  left: 7px;
-  top: 7px;
-  width: 70px;
-  height: 70px;
-  outline: 4px solid rgba(249, 222, 220, 0.08);
-  outline-offset: -2px;
-  background: #fff;
-}
-body.emisoras .control--play::after {
-  content: "";
-  position: absolute;
-  left: 33.67px;
-  top: 27.04px;
-  width: 22.92px;
-  height: 30.92px;
-  background: #1D1B20;
+  font-size: 84px;
 }
 
 /* ---------- ESCRITORIO: paneles de cristal a la derecha ---------- */
@@ -12448,6 +12400,12 @@ body.emisoras .control--play::after {
     display: block;
     max-width: none;
     margin: 0;
+  }
+  body.emisoras .buscador .bi-person {
+    display: none;
+  }
+  body.emisoras .buscador input {
+    padding: 0 52px 0 16px;
   }
   body.emisoras .fondo {
     display: block;
@@ -12484,20 +12442,16 @@ body.emisoras .control--play::after {
     position: absolute;
     left: 14px;
     top: 17px;
+    display: grid;
+    place-items: center;
     width: 63px;
     height: 62px;
     overflow: hidden;
+    font-size: 46px;
+    line-height: 1;
+    color: #0E4957;
     background: #fff;
     border-radius: 100px;
-  }
-  body.emisoras .perfil a::after {
-    content: "";
-    position: absolute;
-    left: 9.31px;
-    top: 15.5px;
-    width: 44.39px;
-    height: 39.73px;
-    background: #0E4957;
   }
   body.emisoras {
     /* Panel derecho: buscador + filtro + lista */
@@ -12511,12 +12465,6 @@ body.emisoras .control--play::after {
     padding: 16px 23px 26px 30px;
     background: linear-gradient(180deg, rgba(114, 153, 162, 0.65), rgba(42, 57, 60, 0.65));
     border-radius: 44px;
-  }
-  body.emisoras .buscador::before {
-    display: none;
-  }
-  body.emisoras .buscador input {
-    padding: 0 52px 0 16px;
   }
   body.emisoras .filtros {
     margin-top: 14px;
@@ -12693,7 +12641,8 @@ body.emisoras .control--play::after {
   body.login aside {
     pointer-events: none;
   }
-  body.login aside video, body.login aside audio {
+  body.login aside video,
+  body.login aside audio {
     pointer-events: auto;
   }
   body.login aside audio {

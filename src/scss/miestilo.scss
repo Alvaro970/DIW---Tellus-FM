@@ -7,7 +7,9 @@ body {
   box-sizing: border-box;
 }
 
-header,main,footer {
+header,
+main,
+footer {
   max-width: 480px;
   margin: 0 auto;
 }
@@ -68,7 +70,7 @@ header button {
 .miWeb {
   background-color: white;
 
-  @media(min-width: 50rem){
+  @media(min-width: 50rem) {
     background-image: none;
     background-size: auto;
   }
@@ -91,20 +93,35 @@ body.login {
   line-height: 22px;
   font-family: "Figtree", sans-serif;
 
-  aside { display: none; }
+  aside {
+    display: none;
+  }
 
-  header, main, footer { width: 100%; }
+  header,
+  main,
+  footer {
+    width: 100%;
+  }
 
-  h1, h2, p { margin: 0; }
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
 
-  input, button { border-radius: 16px; }
+  input,
+  button {
+    border-radius: 16px;
+  }
 
   a {
     color: $morado;
     font-weight: 600;
     text-decoration: none;
 
-    &:hover { text-decoration: underline; }
+    &:hover {
+      text-decoration: underline;
+    }
   }
 
   :focus-visible {
@@ -135,7 +152,9 @@ body.login {
     grid-template-columns: 1fr 1fr; // Google y Apple, uno al lado del otro
     gap: 32px 12px;
 
-    > :not(button) { grid-column: 1 / -1; }
+    > :not(button) {
+      grid-column: 1 / -1;
+    }
   }
 
   form {
@@ -161,7 +180,9 @@ body.login {
       background: #F9FAFB;
       border: 1px solid $gris;
 
-      &:hover { border-color: #9CA3AF; }
+      &:hover {
+        border-color: #9CA3AF;
+      }
 
       &:focus {
         outline: none;
@@ -189,7 +210,9 @@ body.login {
       background: none;
       border: 0;
 
-      &:hover { color: $morado; }
+      &:hover {
+        color: $morado;
+      }
     }
 
     a {
@@ -198,7 +221,7 @@ body.login {
       font-size: 14px;
     }
 
-    > button {
+    >button {
       height: 56px;
       font-weight: 700;
       color: white;
@@ -213,7 +236,7 @@ body.login {
   }
 
   /* "O CONTINÚA CON" con una línea a cada lado */
-  .miWeb > p:first-of-type {
+  .miWeb>p:first-of-type {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -221,7 +244,8 @@ body.login {
     text-transform: uppercase;
     color: #9CA3AF;
 
-    &::before, &::after {
+    &::before,
+    &::after {
       content: "";
       flex: 1;
       height: 1px;
@@ -230,7 +254,7 @@ body.login {
   }
 
   /* Google / Apple */
-  .miWeb > button {
+  .miWeb>button {
     height: 52px;
     background: white;
     border: 1px solid $gris;
@@ -242,10 +266,12 @@ body.login {
   }
 
   /* "¿Nuevo en World Wide FM? Crea una cuenta" */
-  .miWeb > p:last-of-type {
+  .miWeb>p:last-of-type {
     text-align: center;
 
-    a { font-weight: 900; }
+    a {
+      font-weight: 900;
+    }
   }
 
   footer {
@@ -281,7 +307,9 @@ body.login {
         border-radius: 8px;
       }
 
-      strong { text-transform: uppercase; }
+      strong {
+        text-transform: uppercase;
+      }
 
       h2 {
         font-size: 40px;
@@ -289,17 +317,24 @@ body.login {
         font-weight: 800;
       }
 
-      p { color: #D1D5DB; }
+      p {
+        color: #D1D5DB;
+      }
     }
 
-    header, main {
+    header,
+    main {
       grid-column: 2;
       width: 90%;
     }
 
-    header { grid-row: 2; }
+    header {
+      grid-row: 2;
+    }
 
-    main { grid-row: 3; }
+    main {
+      grid-row: 3;
+    }
 
     /* El footer va a la esquina inferior del panel izquierdo */
     footer {
@@ -351,7 +386,8 @@ body.emisoras {
   padding: 0;
   font-family: $fuente-base;
 
-  p, ul {
+  p,
+  ul {
     margin: 0;
     padding: 0;
     list-style: none;
@@ -362,7 +398,7 @@ body.emisoras {
     display: flex;
     flex-direction: column;
     max-width: 480px;
-    height: 100vh;     // respaldo para navegadores antiguos
+    height: 100vh; // respaldo para navegadores antiguos
     height: 100dvh;
     margin: 0 auto;
     overflow: hidden;
@@ -370,7 +406,10 @@ body.emisoras {
   }
 
   // Solo existen en escritorio
-  .fondo, .perfil { display: none; }
+  .fondo,
+  .perfil {
+    display: none;
+  }
 
   /* Buscador, filtros y lista (el mapa va detrás) */
   .lateral {
@@ -390,12 +429,17 @@ body.emisoras {
     width: 114%;
     max-width: none;
     transform: translate(-50%, -50%);
-    opacity: .1;    
+    opacity: .1;
     pointer-events: none;
   }
 
-  .buscador, .filtros, .lista { position: relative; } // por encima del mapa
+  .buscador,
+  .filtros,
+  .lista {
+    position: relative;
+  }
 
+  // por encima del mapa
   .buscador {
     height: 56px;
     background: $gris-claro;
@@ -413,19 +457,28 @@ body.emisoras {
       border-radius: 16px;
     }
 
-    // menú (izquierda) y lupa (derecha)
-    &::before {
-      @include pieza(16.67px, 17.5px, 18.67px, 21px);
-      @include contorno(1.6px, #1E1E1E);
+    .bi-search,
+    .bi-person {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      line-height: 1;
+      pointer-events: none;
     }
 
-    &::after {
-      @include pieza(auto, 19px, 18px, 18px);
-      right: 20.84px;
-      background: #929AA9;
+    // lupa (Bootstrap Icons) a la derecha
+    .bi-search {
+      right: 20px;
+      font-size: 18px;
+      color: #929AA9;
     }
 
-    &::before, &::after { pointer-events: none; }
+    // silueta de usuario a la izquierda (solo móvil)
+    .bi-person {
+      left: 17px;
+      font-size: 20px;
+      color: #1E1E1E;
+    }
   }
 
   .filtros {
@@ -443,16 +496,11 @@ body.emisoras {
     font: 400 16px/16px $fuente-base;
     cursor: pointer;
 
-    &::before { content: ""; } // el icono
-
     &--on {
+      color: #fff;
+      font-size: 16px;
+      line-height: 1;
       background: #2C2C2C;
-
-      &::before {
-        width: 15px;
-        height: 16.66px;
-        @include contorno(1px);
-      }
     }
 
     &--off {
@@ -461,11 +509,9 @@ body.emisoras {
       color: $gris-texto;
       background: $gris-claro;
 
-      &::before {
-        width: 10px;
-        height: 10px;
+      .bi {
         margin-left: 6px;
-        @include contorno(2px, $gris-texto);
+        font-size: 12px;
       }
     }
   }
@@ -475,8 +521,8 @@ body.emisoras {
     flex-direction: column;
     gap: 24px;
     margin: 10px 6px 0;
-    flex: 1;             
-    min-height: 0;       
+    flex: 1;
+    min-height: 0;
     overflow-y: auto;
   }
 
@@ -540,12 +586,14 @@ body.emisoras {
     }
   }
 
-  /* Botones del reproductor (iconos provisionales de Figma) */
+  /* Botones del reproductor (Bootstrap Icons) */
   .control {
-    position: relative;
+    display: grid;
+    place-items: center;
     flex-shrink: 0;
     padding: 0;
-    overflow: hidden;
+    line-height: 1;
+    color: #fff;
     background: none;
     border: 0;
     cursor: pointer;
@@ -555,44 +603,24 @@ body.emisoras {
       outline-offset: 2px;
     }
 
-    &--extra, &--fav { width: 34px; height: 34px; }
+    &--extra,
+    &--fav {
+      width: 34px;
+      height: 34px;
+      font-size: 28px;
+    }
 
-    &--izq, &--der {
+    &--izq,
+    &--der {
       width: 48px;
       height: 48px;
-
-      &::before {
-        @include pieza(10px, 8px, 28px, 32px);
-        @include contorno;
-      }
-    }
-
-    &--der { transform: rotate(180deg); }
-
-    &--extra::before {
-      @include pieza(4.25px, 2.83px, 25.5px, 28.33px);
-      background: #fff;
-    }
-
-    &--fav::before {
-      @include pieza(2.19px, 4.25px, 29.61px, 25.83px);
-      @include contorno;
+      font-size: 40px;
     }
 
     &--play {
       width: 84px;
       height: 84px;
-
-      &::before {
-        @include pieza(7px, 7px, 70px, 70px);
-        @include contorno(4px, rgba(249, 222, 220, .08));
-        background: #fff;
-      }
-
-      &::after {
-        @include pieza(33.67px, 27.04px, 22.92px, 30.92px);
-        background: #1D1B20;
-      }
+      font-size: 84px;
     }
   }
 }
@@ -604,6 +632,16 @@ body.emisoras {
       display: block;
       max-width: none;
       margin: 0;
+    }
+
+    .buscador {
+      .bi-person {
+        display: none;
+      }
+
+      input {
+        padding: 0 52px 0 16px;
+      }
     }
 
     .fondo {
@@ -625,26 +663,28 @@ body.emisoras {
       height: 96px;
       @include cristal;
 
-      &::after { // separador
+      &::after {
+        // separador
         @include pieza(99px, 29px, 5px, 43.52px);
         background: #8E8E93;
         border-radius: 3px;
       }
 
-      a { // avatar
+      a {
+        // avatar
         position: absolute;
         left: 14px;
         top: 17px;
+        display: grid;
+        place-items: center;
         width: 63px;
         height: 62px;
         overflow: hidden;
+        font-size: 46px;
+        line-height: 1;
+        color: #0E4957;
         background: #fff;
         border-radius: 100px;
-
-        &::after {
-          @include pieza(9.31px, 15.5px, 44.39px, 39.73px);
-          background: #0E4957;
-        }
       }
     }
 
@@ -659,15 +699,13 @@ body.emisoras {
       @include cristal;
     }
 
-
-    .buscador {
-      &::before { display: none; } // sin icono de menú
-      input { padding: 0 52px 0 16px; }
+    .filtros {
+      margin-top: 14px;
     }
 
-    .filtros { margin-top: 14px; }
-
-    .chip--on { display: none; }
+    .chip--on {
+      display: none;
+    }
 
     .lista {
       flex: 1;
@@ -698,11 +736,19 @@ body.emisoras {
       color: #fff;
       @include cristal;
 
-      &::before { content: none; } // sin tirador
+      &::before {
+        content: none;
+      }
 
-      p { font-size: 16px; }
+      // sin tirador
 
-      &__controles { margin-top: 38px; }
+      p {
+        font-size: 16px;
+      }
+
+      &__controles {
+        margin-top: 38px;
+      }
     }
   }
 }
@@ -717,7 +763,7 @@ body.emisoras {
   height: 44px;
   padding: 0 20px;
   font: 700 14px/1 "Figtree", sans-serif;
-  color: #FFFFFF;             
+  color: #FFFFFF;
   background: #4F46E5;
   border: 0;
   border-radius: 999px;
@@ -742,7 +788,7 @@ $gris-900: #111827;
 $gris-400: #9CA3AF;
 $gris-50: #F9FAFB;
 $gris-sec: #4B5563;
-$morado-claro: #818CF8; 
+$morado-claro: #818CF8;
 
 [data-bs-theme="dark"] {
   --bs-body-bg: #{$gris-900};
@@ -754,28 +800,45 @@ $morado-claro: #818CF8;
   --bs-link-color: #{$morado-claro};
   --bs-link-hover-color: #{$morado-claro};
 
-  .miWeb { background-color: $gris-900; }
+  .miWeb {
+    background-color: $gris-900;
+  }
 
-  #emisora li { border-color: $gris-sec; }
+  #emisora li {
+    border-color: $gris-sec;
+  }
 
-  #theme-toggle:focus-visible { outline-color: $gris-50; }
+  #theme-toggle:focus-visible {
+    outline-color: $gris-50;
+  }
 
   body.login {
-    a { color: $morado-claro; }
+    a {
+      color: $morado-claro;
+    }
 
-    :focus-visible { outline-color: $morado-claro; }
+    :focus-visible {
+      outline-color: $morado-claro;
+    }
 
     form {
-      .campo { color: $gris-400; }
+      .campo {
+        color: $gris-400;
+      }
 
       input {
         color: $gris-50;
         background: $gris-900;
         border-color: $gris-sec;
 
-        &::placeholder { color: $gris-400; opacity: 1; }
+        &::placeholder {
+          color: $gris-400;
+          opacity: 1;
+        }
 
-        &:hover { border-color: $gris-400; }
+        &:hover {
+          border-color: $gris-400;
+        }
 
         &:focus {
           border-color: $morado-claro;
@@ -786,19 +849,24 @@ $morado-claro: #818CF8;
       .campo button {
         color: $gris-400;
 
-        &:hover { color: $morado-claro; }
+        &:hover {
+          color: $morado-claro;
+        }
       }
     }
 
     /* "O CONTINÚA CON" */
-    .miWeb > p:first-of-type {
+    .miWeb>p:first-of-type {
       color: $gris-400;
 
-      &::before, &::after { background: $gris-sec; }
+      &::before,
+      &::after {
+        background: $gris-sec;
+      }
     }
 
     /* Google / Apple */
-    .miWeb > button {
+    .miWeb>button {
       color: $gris-50;
       background: $gris-900;
       border-color: $gris-sec;
@@ -809,7 +877,9 @@ $morado-claro: #818CF8;
       }
     }
 
-    footer { color: $gris-400; }
+    footer {
+      color: $gris-400;
+    }
   }
 }
 
@@ -830,7 +900,8 @@ $morado-claro: #818CF8;
       object-fit: cover;
     }
 
-    &::before { // velo para que se lea el texto
+    &::before {
+      // velo para que se lea el texto
       content: "";
       position: absolute;
       inset: 0;
@@ -841,9 +912,19 @@ $morado-claro: #818CF8;
 
     // los clics en el texto llegan a los controles del vídeo
     pointer-events: none;
-    video, audio { pointer-events: auto; }
-    audio { width: 100%; max-width: 360px; }
+
+    video,
+    audio {
+      pointer-events: auto;
+    }
+
+    audio {
+      width: 100%;
+      max-width: 360px;
+    }
   }
 
-  body.login footer { bottom: 80px; }
+  body.login footer {
+    bottom: 80px;
+  }
 }

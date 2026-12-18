@@ -4,10 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>World Wide FM - Emisoras</title>
+  <title>Tellus FM - Emisoras</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="../css/miestilo.css">
 
 </head>
@@ -21,68 +22,77 @@
       <img class="fondo" src="../media/img/pexels-zelch-30596256.jpg" alt="" width="3840" height="2160">
     </picture>
 
-    <div class="perfil"><a href="#" aria-label="Perfil"></a></div>
+    <div class="perfil">
+      <a href="#" aria-label="Perfil"><i class="bi bi-person-fill" aria-hidden="true"></i></a>
+    </div>
 
     <!-- Buscador, filtros y lista (con el mapa detrás) -->
     <section class="lateral">
-      <img class="mapa" src="../media/img/tellus-fm-logo.svg" alt="Mapa de emisoras">
+      <img class="mapa" src="../media/img/tellus-fm-logo.svg" alt="">
 
       <div class="buscador">
+        <i class="bi bi-person" aria-hidden="true"></i>
         <input type="search" placeholder="Buscar emisora" aria-label="Buscar emisora">
+        <i class="bi bi-search" aria-hidden="true"></i>
       </div>
 
       <div class="filtros">
-        <button class="chip chip--on" type="button" aria-label="Filtros"></button>
-        <button class="chip chip--off" type="button">España</button>
+        <button class="chip chip--on" type="button" aria-label="Notificaciones">
+          <i class="bi bi-bell" aria-hidden="true"></i>
+        </button>
+        <button class="chip chip--off" type="button">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+          España
+        </button>
       </div>
 
       <ul class="lista">
         <li class="emisora">
           <picture>
             <source srcset="../media/img/hand_icon.webp" type="image/webp">
-            <img src="../media/img/hand_icon.png" alt="" class="logo-emisora">
+            <img src="../media/img/hand_icon.jpg" alt="Logo de Onda Nómada" class="logo-emisora">
           </picture>
           Onda Nómada.
         </li>
         <li class="emisora">
           <picture>
             <source srcset="../media/img/antenas_icon.webp" type="image/webp">
-            <img src="../media/img/antenas_icon.png" alt="" class="logo-emisora">
+            <img src="../media/img/antenas_icon.jpg" alt="Logo de Radio Farola" class="logo-emisora">
           </picture>
           Radio Farola.
         </li>
         <li class="emisora">
           <picture>
             <source srcset="../media/img/compass.webp" type="image/webp">
-            <img src="../media/img/compass.png" alt="" class="logo-emisora">
+            <img src="../media/img/compass.jpg" alt="Logo de Brújula FM" class="logo-emisora">
           </picture>
           Frecuencia Brújula.
         </li>
         <li class="emisora">
           <picture>
-            <source srcset="https://placehold.co/44x44/webp" type="image/webp">
-            <img src="https://placehold.co/44x44/png" alt="" class="logo-emisora">
+            <source srcset="../media/img/eco-planeta.webp" type="image/webp">
+            <img src="../media/img/eco-planeta.jpg" alt="Logo de Eco Planeta FM" class="logo-emisora">
           </picture>
           Eco Planeta FM.
         </li>
         <li class="emisora">
           <picture>
-            <source srcset="https://placehold.co/44x44/webp" type="image/webp">
-            <img src="https://placehold.co/44x44/png" alt="" class="logo-emisora">
+            <source srcset="../media/img/la-marea.webp" type="image/webp">
+            <img src="../media/img/la-marea.jpg" alt="Logo de La Marea FM" class="logo-emisora">
           </picture>
           La Marea FM.
         </li>
         <li class="emisora">
           <picture>
-            <source srcset="https://placehold.co/44x44/webp" type="image/webp">
-            <img src="https://placehold.co/44x44/png" alt="" class="logo-emisora">
+            <source srcset="../media/img/antena-cometa.webp" type="image/webp">
+            <img src="../media/img/antena-cometa.jpg" alt="Logo de Antena Cometa" class="logo-emisora">
           </picture>
           Antena Cometa.
         </li>
         <li class="emisora">
           <picture>
-            <source srcset="https://placehold.co/44x44/webp" type="image/webp">
-            <img src="https://placehold.co/44x44/png" alt="" class="logo-emisora">
+            <source srcset="../media/img/radio-sobremesa.webp" type="image/webp">
+            <img src="../media/img/radio-sobremesa.jpg" alt="Logo de Radio Sobremesa" class="logo-emisora">
           </picture>
           Radio Sobremesa.
         </li>
@@ -92,15 +102,25 @@
     <!-- Reproductor -->
     <section class="reproductor" aria-label="Reproductor">
       <div class="reproductor__titulo">
-        <button class="control control--extra" type="button" aria-label="Opciones"></button>
+        <button class="control control--extra" type="button" aria-label="Compartir">
+          <i class="bi bi-share" aria-hidden="true"></i>
+        </button>
         <p>Los 40 Principales<br>País: España</p>
-        <button class="control control--fav" type="button" aria-label="Favorito"></button>
+        <button class="control control--fav" type="button" aria-label="Favorito">
+          <i class="bi bi-heart" aria-hidden="true"></i>
+        </button>
       </div>
 
       <div class="reproductor__controles">
-        <button class="control control--izq" type="button" aria-label="Anterior"></button>
-        <button class="control control--play" type="button" aria-label="Reproducir"></button>
-        <button class="control control--der" type="button" aria-label="Siguiente"></button>
+        <button class="control control--izq" type="button" aria-label="Anterior">
+          <i class="bi bi-skip-start" aria-hidden="true"></i>
+        </button>
+        <button class="control control--play" type="button" aria-label="Reproducir">
+          <i class="bi bi-play-circle-fill" aria-hidden="true"></i>
+        </button>
+        <button class="control control--der" type="button" aria-label="Siguiente">
+          <i class="bi bi-skip-end" aria-hidden="true"></i>
+        </button>
       </div>
     </section>
 
