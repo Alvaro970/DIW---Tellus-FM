@@ -11,3 +11,19 @@
 
 -Firefox-
 <img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/7b876425-cb8b-45d8-9f42-17b978adf31c" />
+
+
+Muestra de la consola(En el caso de que hubiera errores, la consola los mostraria):
+-Google- (Login)
+<img width="1905" height="855" alt="image" src="https://github.com/user-attachments/assets/fb3a2f06-38d0-407a-9e7c-cd3bbaae043e" />
+-Google- (Emisoras)
+<img width="1908" height="864" alt="image" src="https://github.com/user-attachments/assets/9f0e35c4-1a6e-49cb-8869-81fc38ef01ce" />
+
+
+-Firefox (Login)
+<img width="1912" height="984" alt="image" src="https://github.com/user-attachments/assets/5cfb7467-f3c7-457c-bc42-d7d66847556e" />
+
+-Firefox (Emisoras)
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/7e595bdd-0fec-4308-b8de-67fea825141d" />
+
+
